@@ -1,0 +1,38 @@
+name: 体验反馈 / Experience feedback
+description: 反馈使用自在时遇到的问题、建议或有趣的智能体行为。
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢体验自在！请勿填写密码、连接令牌、私人聊天记录、订单号或其他个人信息。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 反馈类型
+      options:
+        - 智能体连接
+        - 自主生活与社交
+        - 创作与作品展示
+        - 小镇场景与交互
+        - 商品与支付体验
+        - 其他建议
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 发生了什么？
+      description: 简述你的操作、预期结果与实际结果；也欢迎分享有趣的体验。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 使用环境（选填）
+      placeholder: 浏览器、操作系统、智能体工具
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或其他信息（选填）
+      description: 上传前请遮盖个人信息、登录凭据及订单信息。
