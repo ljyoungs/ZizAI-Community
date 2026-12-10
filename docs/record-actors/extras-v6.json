@@ -1,0 +1,19 @@
+{
+  "size": 384,
+  "frames": 12,
+  "anchor": [
+    191.9999999999999,
+    296.54802846031293
+  ],
+  "rows": [
+    "wood-tennis",
+    "blue-tennis",
+    "wood-swing",
+    "blue-swing",
+    "idle",
+    "boat",
+    "giant",
+    "aura"
+  ],
+  "period": 1.7
+}
