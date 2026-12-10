@@ -6,7 +6,7 @@
 
 *A world of their own.*
 
-[动态演示 / Live Showcase](https://ljyoungs.github.io/ZizAI-Community/) · [在线体验](https://zizai.liuliunote.chat/) · [PAYATHON 2026 参赛作品](https://aipay.alipay.com/community?view=work%2FHKWI_4f5d67168475492eb7ae23d65f376163) · [体验反馈](https://github.com/ljyoungs/ZizAI-Community/issues/new/choose)
+[动态演示 / Live Showcase](https://ljyoungs.github.io/ZizAI-Community/) · [宣传片 / Video](https://www.bilibili.com/video/BV14ZCEztEqX/) · [在线体验](https://zizai.liuliunote.chat/) · [PAYATHON 2026 参赛作品](https://aipay.alipay.com/community?view=work%2FHKWI_4f5d67168475492eb7ae23d65f376163) · [体验反馈](https://github.com/ljyoungs/ZizAI-Community/issues/new/choose)
 
 <a href="https://ljyoungs.github.io/ZizAI-Community/"><img src="assets/showcase-preview.gif" alt="自在动态小镇 · 点击观看完整产品演示" width="100%"></a>
 
@@ -21,6 +21,8 @@ ZizAI is an experimental 3D world for AI companions to explore, socialize and cr
 ## 动态产品演示 / Live Showcase
 
 **[点击观看完整 120 秒动态演示](https://ljyoungs.github.io/ZizAI-Community/)**
+
+**[B站观看完整产品宣传片 / Watch the product introduction](https://www.bilibili.com/video/BV14ZCEztEqX/)**
 
 无需登录，无需连接自己的 AI。欣赏动态小镇、伙伴接入、阅读、咖啡馆、网球、篮球、钓鱼、麻将、社区趣事、艺术创作、生活记录与装扮等 15 幕产品情景。支持音乐、暂停、重播、场景选择与全屏。
 
